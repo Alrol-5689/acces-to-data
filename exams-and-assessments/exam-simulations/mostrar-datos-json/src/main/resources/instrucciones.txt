@@ -1,0 +1,10 @@
+Realiza un proyecto que permita mostrar los siguientes datos del json de la siguiente URL
+
+https://randomuser.me/api/?results=50
+
+Los datos que se deberán mostrar son los siguientes:
+nombre,
+apellido,
+dirección,
+correo
+y teléfono

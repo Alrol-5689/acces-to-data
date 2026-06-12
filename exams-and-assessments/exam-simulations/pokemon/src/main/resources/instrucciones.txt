@@ -1,0 +1,12 @@
+Ejercicio 16-1 - JSON
+
+Consulta datos sobre PokeAPI mediante un menu:
+
+1. Ver todos los pokemon. El sistema pide un numero N y muestra el nombre de los N pokemon.
+   Endpoint usado: https://pokeapi.co/api/v2/pokemon?limit=N
+
+2. Ver un pokemon en concreto. El sistema pide el id y muestra el nombre y sus habilidades.
+   Endpoint usado: https://pokeapi.co/api/v2/pokemon/{id}/
+
+Nota: el enunciado menciona pokemon-species/{id}, pero ese endpoint no contiene abilities.
+Para mostrar habilidades se usa pokemon/{id}/.

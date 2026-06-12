@@ -1,0 +1,19 @@
+Ejercicio 16-2 - Spring Boot
+
+Crea una base de datos donde exista una tabla empleados con:
+
+nombre,
+apellido,
+dni,
+correo
+y pass.
+Una vez hecho esto, crea el proyecto spring boot que permita conectar con la base de datos
+y permita realizar las siguientes acciones
+
+1. Realiza un login con correo y pass. Una vez el usuario haya realizado lógin, el sistema pedirá que es la acción que se quiere realizar:
+
+2. Listar empleados
+
+3. Agregar empleados
+
+Crea las entidades, servicios, repositorios y controladores que consideres necesarios
